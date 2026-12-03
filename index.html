@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Block: Live Order Blocks &amp; Liquidity for F&amp;O Stocks</title>
+<meta name="description" content="Black Block scans 200+ F&O stocks for order blocks and liquidity, so Indian traders can see where institutional money is positioned before the move.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="lock-overlay" id="lock-overlay">
+  <div class="lock-card">
+    <div class="lock-logo">BB</div>
+    <h1>Black Block</h1>
+    <p>Enter the password to continue.</p>
+    <form id="lock-form">
+      <input type="password" id="lock-password" placeholder="Password" autocomplete="off" required>
+      <button class="btn" type="submit">Unlock</button>
+    </form>
+    <p class="lock-error" id="lock-error" hidden>Galat password. Dobara try karein.</p>
+  </div>
+</div>
+
+<div id="site-content">
+<header class="site">
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="logo-mark">BB</span> Black Block</a>
+    <button class="icon-btn menu-btn" data-menu-toggle aria-label="Menu">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html#features">Features</a>
+      <a href="blog.html">Blog</a>
+      <a href="updates.html">Updates</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="board.html">Live Board</a>
+      <a href="login.html" class="btn small">Sign in</a>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">☀️</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero container">
+  <span class="eyebrow">Live Order Blocks &amp; Liquidity</span>
+  <h1>See Where Big Money<br>Is Placing Orders <span>Before the Move</span></h1>
+  <p class="lead">Black Block scans 200+ F&amp;O stocks every minute during market hours and ranks them by order-block and liquidity signals — so you stop guessing and start seeing.</p>
+  <ul class="hero-bullets">
+    <li>Institutional Level Order Block</li>
+    <li>Find Liquidity Traps Early</li>
+    <li>Confusion Free Trading</li>
+    <li>Works on Any Phone/Computer</li>
+  </ul>
+  <div class="hero-cta">
+    <a class="btn" href="login.html">Sign in</a>
+    <a class="btn ghost" href="#how">See how it works</a>
+  </div>
+  <div class="hero-phones">
+    <div class="phone"><div class="phone-screen">
+      <h4>TOP PICKS · 9:15 AM</h4>
+      <div class="phone-row"><span><b>SBIN</b></span><span class="up">+2.84%</span></div>
+      <div class="phone-row"><span><b>AXISBANK</b></span><span class="up">+2.31%</span></div>
+      <div class="phone-row"><span><b>TITAN</b></span><span class="up">+2.06%</span></div>
+      <div class="phone-row"><span><b>INFY</b></span><span class="down">−2.47%</span></div>
+      <canvas id="index-sample-chart" style="width:100%;margin-top:12px"></canvas>
+      <p style="font-size:.8rem;margin-top:8px">Sample board — demo data, not live market data.</p>
+    </div></div>
+    <div class="phone"><div class="phone-screen">
+      <h4>SBIN · ORDER BLOCK CHART</h4>
+      <div class="mini-chart"></div>
+      <div class="phone-row"><span>Price</span><b>842.35</b></div>
+      <div class="phone-row"><span>Strength score</span><b>94 / 100</b></div>
+      <div class="phone-row"><span>Liquidity score</span><b>91 / 100</b></div>
+      <div class="phone-row"><span>Zone</span><b class="up">Holding above block</b></div>
+      <p style="font-size:.8rem;margin-top:8px">Pullback holding above its order block. Demo chart.</p>
+    </div></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2 class="center">Watch Black Block in action</h2>
+    <p class="center">Five short walkthroughs — what each signal looks like on a real trading morning.</p>
+    <div class="grid c3" style="grid-template-columns:repeat(5,1fr)">
+      <div class="video-card"><div class="video-thumb">▶️</div><div class="body"><h3>Perfect Entry</h3><p>How a clean order block sets up the entry.</p></div></div>
+      <div class="video-card"><div class="video-thumb">📈</div><div class="body"><h3>Consistency</h3><p>Same routine, every morning, no chart-hopping.</p></div></div>
+      <div class="video-card"><div class="video-thumb">💧</div><div class="body"><h3>Liquidity Level</h3><p>Spot the level where stops get hunted.</p></div></div>
+      <div class="video-card"><div class="video-thumb">🧱</div><div class="body"><h3>Order Block Power</h3><p>Why institutions defend their zones.</p></div></div>
+      <div class="video-card"><div class="video-thumb">🎯</div><div class="body"><h3>Daily Profit</h3><p>Plan the exit before you enter the trade.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="container">
+    <h2 class="center">Live Order Block &amp; Liquidity. See it first.</h2>
+    <p class="center">Three tools, one screen, zero confusion.</p>
+    <div class="grid c3 mt">
+      <div class="card">
+        <div class="step-num">01</div>
+        <h3>Order Block Charts</h3>
+        <p>See where big money started the move. Reversal build-up, liquidity traps and the best zones — marked on the chart, not hidden in indicators.</p>
+        <div class="phone" style="width:100%"><div class="phone-screen" style="min-height:180px">
+          <h4>CHART · DEMO</h4><div class="mini-chart"></div>
+          <div class="phone-row"><span>Zone</span><b class="up">Order block held</b></div>
+        </div></div>
+      </div>
+      <div class="card">
+        <div class="step-num">02</div>
+        <h3>Liquidity Board</h3>
+        <p>The power of institutional traders, now with you. Live best trades, liquidity-based entry and exit, and confusion-free trading — every minute.</p>
+        <div class="phone" style="width:100%"><div class="phone-screen" style="min-height:180px">
+          <h4>LIQUIDITY · DEMO</h4>
+          <div class="phone-row"><span><b>SBIN</b></span><span class="up">91</span></div>
+          <div class="phone-row"><span><b>AXISBANK</b></span><span class="up">88</span></div>
+          <div class="phone-row"><span><b>INFY</b></span><span class="down">89</span></div>
+        </div></div>
+      </div>
+      <div class="card">
+        <div class="step-num">03</div>
+        <h3>Market X-Ray</h3>
+        <p>Join 2,000+ traders using institutional data. Find what to trade in seconds — liquidity gives the best entry, the order block gives the best timing.</p>
+        <div class="phone" style="width:100%"><div class="phone-screen" style="min-height:180px">
+          <h4>MARKET PICTURE · DEMO</h4>
+          <p style="font-size:2rem;line-height:1.1">🟢 🟢 🔴 🟢<br>🟢 🔴 🟢 🟢<br>🔴 🟢 🟢 🔴</p>
+          <div class="phone-row"><span>Strongest sector</span><b>Banks</b></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2 class="center">Stop Getting Trapped</h2>
+    <div class="compare mt">
+      <div class="bad">
+        <h3>Without Black Block</h3>
+        <ul>
+          <li>Trapped by big money</li>
+          <li>Blind to liquidity levels</li>
+          <li>Stuck in choppy stocks</li>
+          <li>20 charts open by 9:20 AM</li>
+        </ul>
+      </div>
+      <div class="good">
+        <h3>With Black Block</h3>
+        <ul>
+          <li>See where big money sits</li>
+          <li>Liquidity levels in plain sight</li>
+          <li>Only the strongest stocks</li>
+          <li>One board, one clear zone</li>
+        </ul>
+      </div>
+    </div>
+    <p class="center mt">Also included: trading journal, learning videos and a trader community.</p>
+    <div class="center"><a class="btn" href="board.html">Open the demo board</a></div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="container">
+    <h2 class="center">How it works — Small capital. Big rewards.</h2>
+    <div class="grid c3 mt center">
+      <div class="card"><div class="step-num">200+</div><h3>Stocks scanned</h3><p>Every F&amp;O stock, every minute, 9:15–15:30 IST on trading days.</p></div>
+      <div class="card"><div class="step-num">20</div><h3>Strongest ranked first</h3><p>Top picks by strength and liquidity — no more scanning charts by hand.</p></div>
+      <div class="card"><div class="step-num">1</div><h3>One clear zone</h3><p>Click a stock and see its order block, liquidity level and plan.</p></div>
+    </div>
+    <div class="grid c2 mt">
+      <div class="card">
+        <h3>Sample board — demo data</h3>
+        <div class="table-wrap" style="border:none"><table>
+          <thead><tr><th>Bullish</th><th>Change</th></tr></thead>
+          <tbody>
+            <tr><td><b>1 · SBIN</b></td><td class="up">+2.84%</td></tr>
+            <tr><td><b>2 · AXISBANK</b></td><td class="up">+2.31%</td></tr>
+            <tr><td><b>3 · TITAN</b></td><td class="up">+2.06%</td></tr>
+          </tbody>
+        </table></div>
+        <div class="table-wrap mt" style="border:none"><table>
+          <thead><tr><th>Bearish</th><th>Change</th></tr></thead>
+          <tbody><tr><td><b>1 · INFY</b></td><td class="down">−2.47%</td></tr></tbody>
+        </table></div>
+      </div>
+      <div class="card">
+        <h3>SBIN · 842.35 (+2.84%)</h3>
+        <p>Pullback holding above its order block. Sample chart — demo data, not live market data.</p>
+        <canvas id="sample-chart" style="width:100%"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2 class="center">Traders who open it every morning</h2>
+    <p class="center"><span class="stars">★★★★★</span> 4.9 average · 60 reviews · <a href="testimonials.html">Read all reviews</a></p>
+    <div class="grid c3 mt">
+      <div class="card testi"><p>"I used to open twenty charts before 9:20. Now I open one board and I know where to look."</p><p class="who">Rohan, Pune — Options trader</p></div>
+      <div class="card testi"><p>"The liquidity score keeps me out of dead, choppy stocks. My mornings are much calmer now."</p><p class="who">Sneha, Mumbai — F&amp;O trader</p></div>
+      <div class="card testi"><p>"It shows the data and lets me decide. No calls, no noise — that is exactly what I wanted."</p><p class="who">Farhan, Hyderabad — Intraday trader</p></div>
+      <div class="card testi"><p>"The sector flow view is my favourite. I can see which sector is actually moving, not just guessing."</p><p class="who">Priya, Kochi — Swing trader</p></div>
+      <div class="card testi"><p>"I trade only the first hour before work. This board fits that window perfectly."</p><p class="who">Vikram, Indore — Part-time trader</p></div>
+      <div class="card testi"><p>"Clean, fast and works well on my phone. The journal helped me spot my own mistakes."</p><p class="who">Meenakshi, Chennai — Beginner trader</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:760px">
+    <h2 class="center">Frequently asked questions</h2>
+    <div class="mt">
+      <div class="faq-item"><button class="faq-q">What exactly does Black Block show? <span>＋</span></button><div class="faq-a">A live board updated every minute, with order-block marking on charts, strength and liquidity scores, sector flow and a market picture. You stop scanning twenty charts at 9:20 and start from one ranked list.</div></div>
+      <div class="faq-item"><button class="faq-q">How does liquidity help me catch big movers early? <span>＋</span></button><div class="faq-a">The liquidity score combines open interest, momentum and strength. Stocks with no real interest score near zero and stay hidden, so the board only shows names with genuine activity behind them.</div></div>
+      <div class="faq-item"><button class="faq-q">When is the board live? <span>＋</span></button><div class="faq-a">On trading days the board runs 9:15–15:30 IST. Rankings settle after the first few minutes. On holidays and weekends it shows the last session's closing board.</div></div>
+      <div class="faq-item"><button class="faq-q">Can I use it on my phone? <span>＋</span></button><div class="faq-a">Yes. Black Block runs in the browser on phones, tablets and desktops. Nothing to install.</div></div>
+      <div class="faq-item"><button class="faq-q">Does Black Block give buy or sell calls? <span>＋</span></button><div class="faq-a">No. It is a market-analytics and education tool. It shows data and zones; every trading decision is yours. Black Block is not SEBI-registered and gives no investment advice.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt center">
+  <div class="container">
+    <h2>Be ready before the first candle closes</h2>
+    <p>Sign in and the board is waiting for you at 9:15.</p>
+    <div class="hero-cta">
+      <a class="btn" href="login.html">Get started</a>
+      <a class="btn ghost" href="board.html">Try the demo board</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><span class="logo-mark">BB</span> Black Block</a>
+        <p class="mt">The power of liquidity and order blocks, now for Indian traders.</p>
+        <p>Contact: hello@blackblock.in (placeholder)</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="index.html#features">Features</a></li><li><a href="board.html">Live Board</a></li><li><a href="updates.html">Updates</a></li><li><a href="login.html">Sign in</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="about.html">About us</a></li><li><a href="blog.html">Blog</a></li><li><a href="testimonials.html">Testimonials</a></li></ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul><li><a href="terms.html">Terms &amp; Conditions</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="refund-policy.html">Refund policy</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="disclosures.html">Disclosures</a></li></ul>
+      </div>
+    </div>
+    <p class="foot-note">Risk disclosure: Trading in futures and options involves substantial risk of loss and is not suitable for every investor. Black Block provides market analytics and education only — not investment advice, tips or guaranteed returns. Past performance does not guarantee future results. © 2026 Black Block.</p>
+  </div>
+</footer>
+</div>
+<script src="assets/js/lock.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

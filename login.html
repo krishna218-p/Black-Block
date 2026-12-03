@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign in — Black Block</title>
+<meta name="description" content="Sign in to Black Block. Demo page — no real authentication.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="lock-overlay" id="lock-overlay">
+  <div class="lock-card">
+    <div class="lock-logo">BB</div>
+    <h1>Black Block</h1>
+    <p>Enter the password to continue.</p>
+    <form id="lock-form">
+      <input type="password" id="lock-password" placeholder="Password" autocomplete="off" required>
+      <button class="btn" type="submit">Unlock</button>
+    </form>
+    <p class="lock-error" id="lock-error" hidden>Galat password. Dobara try karein.</p>
+  </div>
+</div>
+
+<div id="site-content">
+<header class="site">
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="logo-mark">BB</span> Black Block</a>
+    <button class="icon-btn menu-btn" data-menu-toggle aria-label="Menu">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html#features">Features</a>
+      <a href="blog.html">Blog</a>
+      <a href="updates.html">Updates</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="board.html">Live Board</a>
+      <a href="login.html" class="btn small">Sign in</a>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">☀️</button>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container" style="max-width:520px">
+    <div class="card" style="text-align:center;padding:36px 30px">
+      <h1>Sign in</h1>
+      <p>Welcome back. Choose how to continue.</p>
+      <button class="btn" style="width:100%;margin:10px 0" onclick="document.getElementById('login-note').hidden=false;document.getElementById('login-note').textContent='Demo only: this button does not sign you in. The password lock on this site is the real gate — you are already inside.'">Continue with Google</button>
+      <button class="btn ghost" style="width:100%;margin:10px 0" onclick="document.getElementById('login-note').hidden=false;document.getElementById('login-note').textContent='Demo only: guest login by WhatsApp code is not connected on this demo site. The password lock on this site is the real gate — you are already inside.'">Guest Login (WhatsApp)</button>
+      <p id="login-note" class="demo-note" hidden></p>
+      <div class="card testi mt" style="text-align:left">
+        <p>"I open the board at 9:15, check the top picks, and I am done scanning by 9:20."</p>
+        <p class="who">Aman, Jaipur — Options trader</p>
+      </div>
+      <p class="muted mt" style="font-size:.85rem"><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="refund-policy.html">Refunds</a> · <a href="disclaimer.html">Disclaimer</a></p>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><span class="logo-mark">BB</span> Black Block</a>
+        <p class="mt">The power of liquidity and order blocks, now for Indian traders.</p>
+        <p>Contact: hello@blackblock.in (placeholder)</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="index.html#features">Features</a></li><li><a href="board.html">Live Board</a></li><li><a href="updates.html">Updates</a></li><li><a href="login.html">Sign in</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="about.html">About us</a></li><li><a href="blog.html">Blog</a></li><li><a href="testimonials.html">Testimonials</a></li></ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul><li><a href="terms.html">Terms &amp; Conditions</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="refund-policy.html">Refund policy</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="disclosures.html">Disclosures</a></li></ul>
+      </div>
+    </div>
+    <p class="foot-note">Risk disclosure: Trading in futures and options involves substantial risk of loss and is not suitable for every investor. Black Block provides market analytics and education only — not investment advice, tips or guaranteed returns. Past performance does not guarantee future results. © 2026 Black Block.</p>
+  </div>
+</footer>
+</div>
+<script src="assets/js/lock.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
