@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Live Board (Demo) — Black Block</title>
-<meta name="description" content="Demo live board: ranked F&O stocks by order block and liquidity. Sample data only.">
+<title>Live Board — Black Block</title>
+<meta name="description" content="Live board: ranked F&O stocks by order block and liquidity. Prices from a free delayed feed; OI and scores are sample-model estimates.">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -38,18 +38,48 @@
   </div>
 </header>
 
-<main class="section">
-  <div class="container">
-    <div class="board-head">
-      <div>
-        <h1>Live Board</h1>
-        <p>Top picks ranked by strength and liquidity.</p>
-      </div>
-      <span class="pill gold">Market hours 9:15–15:30 IST</span>
-    </div>
-    <div class="demo-note"><b>Demo data — sample, not live market data.</b> This board uses fixed sample figures to show how the product works. It is not connected to any market feed and is not a buy or sell recommendation.</div>
+<div class="app-shell">
+  <aside class="side-nav" aria-label="App sections">
+    <a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Home</a>
+    <a href="board.html" class="active"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Board</a>
+    <a href="blog.html"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zm0 0a2 2 0 0 0 2 2h13"/></svg>Learn</a>
+    <a href="index.html#videos"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg>Videos</a>
+    <a href="testimonials.html"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 15.2c2.6.3 4.7 1.8 5.5 4.8"/></svg>Community</a>
+    <a href="about.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.14-1.4l2-1.55-2-3.46-2.36.95a7 7 0 0 0-2.42-1.4L13.7 2.6h-3.4l-.38 2.54a7 7 0 0 0-2.42 1.4l-2.36-.95-2 3.46 2 1.55a7 7 0 0 0 0 2.8l-2 1.55 2 3.46 2.36-.95a7 7 0 0 0 2.42 1.4l.38 2.54h3.4l.38-2.54a7 7 0 0 0 2.42-1.4l2.36.95 2-3.46-2-1.55c.1-.45.14-.92.14-1.4z"/></svg>Settings</a>
+    <div class="side-spacer"></div>
+    <a href="login.html"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Account</a>
+    <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">☀️</button>
+  </aside>
 
-    <h2>Sector flow</h2>
+  <main class="board-main">
+    <div class="board-topbar">
+      <div class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input id="stock-search" type="text" placeholder="Search stocks" autocomplete="off" aria-label="Search stocks">
+        <kbd>Ctrl K</kbd>
+      </div>
+      <span class="live-badge" id="live-badge" hidden><span class="dot"></span>LIVE</span>
+      <span class="live-meta" id="live-meta" hidden></span>
+      <span class="demo-label" id="demo-label">Demo data — sample, not live market data</span>
+      <span class="pill gold" style="margin-left:auto">Market hours 9:15–15:30 IST</span>
+    </div>
+
+    <section class="flow-board" id="flow-board" aria-label="Order block flow board">
+      <canvas id="flow-canvas"></canvas>
+      <div class="flow-col" id="flow-rows">
+        <h4>▲ Bullish · ▼ Bearish</h4>
+      </div>
+      <div class="flow-col" id="flow-mid" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;align-content:start">
+        <div class="flow-col" id="mid-bull" style="gap:8px"><h4>Long build-up</h4></div>
+        <div class="flow-col" id="mid-bear" style="gap:8px"><h4>Short build-up</h4></div>
+      </div>
+      <div class="flow-col flow-right" id="flow-right">
+        <h4>Top picks</h4>
+      </div>
+    </section>
+    <p class="muted mt" style="font-size:.9rem">Click any stock to open its order-block chart. Green flows are bullish build-ups, red flows are bearish build-ups.</p>
+
+    <h2 class="mt">Sector flow</h2>
     <div class="chips" id="sector-chips"></div>
     <div class="chips">
       <button class="chip active" data-sector="All">All sectors</button>
@@ -61,28 +91,6 @@
       <button class="chip" data-sector="Consumption">Consumption</button>
       <button class="chip" data-sector="Infra">Infra</button>
     </div>
-
-    <div class="grid c2">
-      <div>
-        <h2 class="up">▲ Bullish — strongest first</h2>
-        <div class="table-wrap"><table>
-          <thead><tr><th>Stock</th><th>Price</th><th>Change</th><th>Strength</th><th>Liquidity</th></tr></thead>
-          <tbody id="bullish-body"></tbody>
-        </table></div>
-      </div>
-      <div>
-        <h2 class="down">▼ Bearish — strongest first</h2>
-        <div class="table-wrap"><table>
-          <thead><tr><th>Stock</th><th>Price</th><th>Change</th><th>Strength</th><th>Liquidity</th></tr></thead>
-          <tbody id="bearish-body"></tbody>
-        </table></div>
-      </div>
-    </div>
-    <p class="muted mt">Click any stock to open its order-block chart.</p>
-
-    <h2 class="mt">Market picture</h2>
-    <p>Every F&amp;O stock as one dot. Green dots are up on the day, red dots are down — dot size is the strength score.</p>
-    <div class="card"><canvas id="market-canvas" style="width:100%"></canvas></div>
 
     <h2 class="mt">Heatmap</h2>
     <div class="heatmap" id="heatmap"></div>
@@ -100,7 +108,7 @@
         </select>
         <button class="btn small" type="submit">Add to watchlist</button>
       </form>
-      <p class="muted">Saved in your browser (localStorage) — demo only.</p>
+      <p class="muted">Saved in your browser (localStorage).</p>
     </div>
 
     <h2 class="mt">Trading journal</h2>
@@ -118,11 +126,6 @@
 
     <div class="grid c2 mt">
       <div class="card">
-        <h3>SBIN · 842.35 (+2.84%)</h3>
-        <p>Sample order-block chart — pullback holding above the block.</p>
-        <canvas id="sample-chart" style="width:100%"></canvas>
-      </div>
-      <div class="card">
         <h3>How to read this board</h3>
         <p>1. Start with the top of the bullish and bearish lists — the strongest names first.<br>
         2. Check the sector flow: trade with the strongest sector, not against it.<br>
@@ -130,12 +133,17 @@
         4. The liquidity level is where stops sit — a break there often means a fast move.<br>
         5. Write the plan in your journal before you trade, not after.</p>
       </div>
+      <div class="card">
+        <h3>SBIN · order-block chart</h3>
+        <p>Pullback holding above the block. Sample chart — OI and scores are estimates from the sample model.</p>
+        <canvas id="sample-chart" style="width:100%"></canvas>
+      </div>
     </div>
-  </div>
-</main>
+  </main>
+</div>
 
 <div class="modal" id="stock-modal">
-  <div class="modal-card">
+  <div class="modal-card wide">
     <button class="close" data-modal-close aria-label="Close">✕</button>
     <h2 id="modal-title">Stock</h2>
     <div id="modal-body"></div>
@@ -169,5 +177,6 @@
 </div>
 <script src="assets/js/lock.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/live.js"></script>
 </body>
 </html>

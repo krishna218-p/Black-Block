@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sign in — Black Block</title>
-<meta name="description" content="Sign in to Black Block. Demo page — no real authentication.">
+<meta name="description" content="Sign in or create your Black Block account. Your account is stored only in your browser.">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -41,11 +41,44 @@
 <main class="section">
   <div class="container" style="max-width:520px">
     <div class="card" style="text-align:center;padding:36px 30px">
-      <h1>Sign in</h1>
-      <p>Welcome back. Choose how to continue.</p>
-      <button class="btn" style="width:100%;margin:10px 0" onclick="document.getElementById('login-note').hidden=false;document.getElementById('login-note').textContent='Demo only: this button does not sign you in. The password lock on this site is the real gate — you are already inside.'">Continue with Google</button>
-      <button class="btn ghost" style="width:100%;margin:10px 0" onclick="document.getElementById('login-note').hidden=false;document.getElementById('login-note').textContent='Demo only: guest login by WhatsApp code is not connected on this demo site. The password lock on this site is the real gate — you are already inside.'">Guest Login (WhatsApp)</button>
-      <p id="login-note" class="demo-note" hidden></p>
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tab-signin" type="button">Sign in</button>
+        <button class="auth-tab" id="tab-signup" type="button">Sign up</button>
+      </div>
+
+      <div id="auth-msg" class="auth-msg" role="status"></div>
+
+      <form id="form-signin" class="auth-form" style="text-align:left">
+        <h1 style="text-align:center">Welcome back</h1>
+        <p style="text-align:center">Sign in to open your board.</p>
+        <label for="si-email">Email</label>
+        <input id="si-email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="si-pass">Password</label>
+        <input id="si-pass" type="password" placeholder="Your password" autocomplete="current-password" required>
+        <button class="btn" type="submit" style="width:100%">Sign in</button>
+        <p class="muted mt" style="text-align:center;font-size:.9rem">New here? Switch to the <a href="#" id="goto-signup">Sign up</a> tab to create your account.</p>
+      </form>
+
+      <form id="form-signup" class="auth-form" style="text-align:left;display:none">
+        <h1 style="text-align:center">Create your account</h1>
+        <p style="text-align:center">One account, stored only in your browser.</p>
+        <label for="su-name">Your name</label>
+        <input id="su-name" type="text" placeholder="e.g. Krishna" autocomplete="name" required>
+        <label for="su-email">Email</label>
+        <input id="su-email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="su-pass">Password</label>
+        <input id="su-pass" type="password" placeholder="At least 6 characters" autocomplete="new-password" minlength="6" required>
+        <button class="btn" type="submit" style="width:100%">Create account</button>
+        <p class="muted mt" style="text-align:center;font-size:.9rem">Already have an account? Switch to the <a href="#" id="goto-signin">Sign in</a> tab.</p>
+      </form>
+
+      <div id="signed-in-box" style="display:none">
+        <h1>Signed in</h1>
+        <p id="signed-in-text"></p>
+        <a class="btn" href="board.html" style="width:100%;margin:10px 0">Open the board</a>
+        <button class="btn ghost" id="signout-btn" type="button" style="width:100%">Sign out</button>
+      </div>
+
       <div class="card testi mt" style="text-align:left">
         <p>"I open the board at 9:15, check the top picks, and I am done scanning by 9:20."</p>
         <p class="who">Aman, Jaipur — Options trader</p>
