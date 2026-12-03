@@ -164,7 +164,21 @@
     { sym: "HINDALCO", price: 684.20, chg: -1.42, strength: 85, liq: 80, sector: "Metals", oi: "13.1L", conv: 80, ob: "Broken", rule: "Rule 3 · VWAP reclaim", r1: -1.2, r2: -2.4, s1: 1.3, s2: 2.6, rr: "1:1.9" },
     { sym: "ONGC", price: 312.45, chg: -1.10, strength: 82, liq: 78, sector: "Energy", oi: "15.7L", conv: 77, ob: "Forming", rule: "Rule 2 · OB + Liquidity", r1: -1.0, r2: -2.0, s1: 1.1, s2: 2.2, rr: "1:1.8" },
     { sym: "WIPRO", price: 512.80, chg: -0.86, strength: 79, liq: 76, sector: "IT", oi: "10.4L", conv: 75, ob: "Forming", rule: "Rule 1 · Breakout retest", r1: -0.8, r2: -1.7, s1: 0.9, s2: 1.9, rr: "1:1.6" },
-    { sym: "ITC", price: 468.15, chg: -0.61, strength: 74, liq: 81, sector: "Consumption", oi: "12.9L", conv: 72, ob: "Forming", rule: "Rule 3 · VWAP reclaim", r1: -0.6, r2: -1.3, s1: 0.7, s2: 1.5, rr: "1:1.5" }
+    { sym: "ITC", price: 468.15, chg: -0.61, strength: 74, liq: 81, sector: "Consumption", oi: "12.9L", conv: 72, ob: "Forming", rule: "Rule 3 · VWAP reclaim", r1: -0.6, r2: -1.3, s1: 0.7, s2: 1.5, rr: "1:1.5" },
+    { sym: "ICICIBANK", price: 1325.40, chg: 1.88, strength: 87, liq: 89, sector: "Banks", oi: "17.3L", conv: 81, ob: "Holding", rule: "Rule 2 · OB + Liquidity", r1: 1.4, r2: 2.8, s1: -1.5, s2: -2.9, rr: "1:2.0" },
+    { sym: "KOTAKBANK", price: 2145.60, chg: 1.35, strength: 83, liq: 85, sector: "Banks", oi: "8.9L", conv: 77, ob: "Forming", rule: "Rule 3 · VWAP reclaim", r1: 1.1, r2: 2.3, s1: -1.2, s2: -2.5, rr: "1:1.8" },
+    { sym: "BAJFINANCE", price: 7420.25, chg: 1.58, strength: 85, liq: 83, sector: "Banks", oi: "7.4L", conv: 79, ob: "Holding", rule: "Rule 1 · Breakout retest", r1: 1.3, r2: 2.7, s1: -1.4, s2: -2.7, rr: "1:1.9" },
+    { sym: "BHARTIARTL", price: 1685.90, chg: 1.12, strength: 80, liq: 81, sector: "Consumption", oi: "10.8L", conv: 75, ob: "Forming", rule: "Rule 2 · OB + Liquidity", r1: 1.0, r2: 2.1, s1: -1.1, s2: -2.3, rr: "1:1.7" },
+    { sym: "SUNPHARMA", price: 1892.35, chg: 0.98, strength: 77, liq: 78, sector: "Consumption", oi: "6.8L", conv: 73, ob: "Forming", rule: "Rule 3 · VWAP reclaim", r1: 0.9, r2: 1.8, s1: -1.0, s2: -2.0, rr: "1:1.6" },
+    { sym: "ULTRACEMCO", price: 11240.75, chg: 0.86, strength: 76, liq: 76, sector: "Infra", oi: "4.9L", conv: 72, ob: "Forming", rule: "Rule 1 · Breakout retest", r1: 0.8, r2: 1.6, s1: -0.9, s2: -1.8, rr: "1:1.5" },
+    { sym: "ADANIENT", price: 3125.50, chg: -2.18, strength: 90, liq: 84, sector: "Infra", oi: "11.6L", conv: 84, ob: "Broken", rule: "Rule 2 · OB + Liquidity", r1: -1.5, r2: -2.9, s1: 1.6, s2: 3.1, rr: "1:2.1" },
+    { sym: "JSWSTEEL", price: 1024.60, chg: -1.64, strength: 86, liq: 82, sector: "Metals", oi: "14.2L", conv: 81, ob: "Broken", rule: "Rule 1 · Breakout retest", r1: -1.3, r2: -2.6, s1: 1.4, s2: 2.8, rr: "1:2.0" },
+    { sym: "VEDL", price: 512.35, chg: -1.28, strength: 83, liq: 79, sector: "Metals", oi: "16.3L", conv: 78, ob: "Broken", rule: "Rule 3 · VWAP reclaim", r1: -1.1, r2: -2.2, s1: 1.2, s2: 2.4, rr: "1:1.8" },
+    { sym: "INDIGO", price: 4685.20, chg: -1.05, strength: 80, liq: 77, sector: "Consumption", oi: "5.7L", conv: 76, ob: "Forming", rule: "Rule 2 · OB + Liquidity", r1: -0.9, r2: -1.9, s1: 1.0, s2: 2.1, rr: "1:1.7" },
+    { sym: "EICHERMOT", price: 5420.80, chg: -0.94, strength: 78, liq: 75, sector: "Auto", oi: "4.3L", conv: 74, ob: "Forming", rule: "Rule 1 · Breakout retest", r1: -0.8, r2: -1.7, s1: 0.9, s2: 1.9, rr: "1:1.6" },
+    { sym: "BPCL", price: 342.15, chg: -0.78, strength: 76, liq: 74, sector: "Energy", oi: "9.6L", conv: 73, ob: "Forming", rule: "Rule 3 · VWAP reclaim", r1: -0.7, r2: -1.5, s1: 0.8, s2: 1.7, rr: "1:1.5" },
+    { sym: "NTPC", price: 412.60, chg: -0.69, strength: 75, liq: 73, sector: "Energy", oi: "12.4L", conv: 72, ob: "Forming", rule: "Rule 2 · OB + Liquidity", r1: -0.6, r2: -1.3, s1: 0.7, s2: 1.5, rr: "1:1.5" },
+    { sym: "COALINDIA", price: 468.90, chg: -0.55, strength: 73, liq: 72, sector: "Energy", oi: "13.8L", conv: 71, ob: "Forming", rule: "Rule 1 · Breakout retest", r1: -0.5, r2: -1.1, s1: 0.6, s2: 1.3, rr: "1:1.4" }
   ];
 
   function fmt(n) { return n.toFixed(2); }
@@ -186,7 +200,7 @@
       var c = o + drift + (rnd() - 0.48) * 3.4;
       var h = Math.max(o, c) + rnd() * 1.4;
       var l = Math.min(o, c) - rnd() * 1.4;
-      candles.push({ o: o, h: h, l: l, c: c });
+      candles.push({ o: o, h: h, l: l, c: c, v: 0.35 + rnd() * 0.65 });
       v = c;
     }
     return candles;
@@ -194,24 +208,38 @@
   function drawCandles(canvas, sym, opts) {
     if (!canvas) { return; }
     opts = opts || {};
-    var dpr = window.devicePixelRatio || 1;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
     var w = canvas.offsetWidth || 300, h = canvas.offsetHeight || 90;
     canvas.width = w * dpr; canvas.height = h * dpr;
     var ctx = canvas.getContext("2d");
-    ctx.scale(dpr, dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
     var candles = genCandles(sym, opts.count || 26);
+    var showVol = !!opts.volume;
+    var volH = showVol ? Math.max(18, Math.round(h * 0.18)) : 0;
+    var chartH = h - volH;
     var all = [];
     candles.forEach(function (c) { all.push(c.h, c.l); });
     var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), pad = (hi - lo) * 0.15 || 1;
     lo -= pad; hi += pad;
-    function y(v) { return h - ((v - lo) / (hi - lo)) * (h - 8) - 4; }
+    function y(v) { return chartH - ((v - lo) / (hi - lo)) * (chartH - 8) - 4; }
     var bw = w / candles.length;
     /* order-block zone */
     var s = SAMPLE.find(function (x) { return x.sym === sym; });
     var bull = !s || s.chg >= 0;
-    ctx.fillStyle = bull ? "rgba(0,200,83,.10)" : "rgba(239,68,68,.10)";
-    ctx.fillRect(0, y(hi - (hi - lo) * 0.42), w, y(lo + (hi - lo) * 0.22) - y(hi - (hi - lo) * 0.42));
+    /* faint horizontal grid */
+    ctx.strokeStyle = "rgba(255,255,255,0.06)";
+    ctx.lineWidth = 1;
+    [0.25, 0.5, 0.75].forEach(function (f) {
+      ctx.beginPath(); ctx.moveTo(0, chartH * f); ctx.lineTo(w, chartH * f); ctx.stroke();
+    });
+    /* order-block zone with a vertical gradient */
+    var zTop = y(hi - (hi - lo) * 0.42), zBot = y(lo + (hi - lo) * 0.22);
+    var zg = ctx.createLinearGradient(0, zTop, 0, zBot);
+    zg.addColorStop(0, bull ? "rgba(0,200,83,.20)" : "rgba(239,68,68,.20)");
+    zg.addColorStop(1, bull ? "rgba(0,200,83,.02)" : "rgba(239,68,68,.02)");
+    ctx.fillStyle = zg;
+    ctx.fillRect(0, zTop, w, zBot - zTop);
     candles.forEach(function (c, i) {
       var x = i * bw + bw / 2, up = c.c >= c.o;
       ctx.strokeStyle = up ? "#00c853" : "#ff3b5c";
@@ -221,6 +249,24 @@
       var bw2 = Math.max(2, bw * 0.55);
       ctx.fillRect(x - bw2 / 2, y(Math.max(c.o, c.c)), bw2, Math.max(1.5, Math.abs(y(c.o) - y(c.c))));
     });
+    /* volume bars along the bottom */
+    if (showVol) {
+      candles.forEach(function (c, i) {
+        var x = i * bw + bw / 2, up = c.c >= c.o;
+        var bh = Math.max(1, c.v * volH);
+        ctx.fillStyle = up ? "rgba(0,200,83,.45)" : "rgba(255,59,92,.45)";
+        ctx.fillRect(x - Math.max(1.5, bw * 0.28), h - bh, Math.max(2, bw * 0.56), bh);
+      });
+    }
+    /* glowing last-close dot */
+    var last = candles[candles.length - 1];
+    if (last) {
+      var lx = (candles.length - 0.5) * bw, ly = y(last.c);
+      ctx.beginPath(); ctx.arc(lx, ly, 6, 0, Math.PI * 2);
+      ctx.fillStyle = bull ? "rgba(0,255,136,.25)" : "rgba(255,51,85,.25)"; ctx.fill();
+      ctx.beginPath(); ctx.arc(lx, ly, 2.6, 0, Math.PI * 2);
+      ctx.fillStyle = "#ffffff"; ctx.fill();
+    }
     if (opts.lines && s) {
       ctx.setLineDash([4, 4]);
       ctx.font = "10px sans-serif";
@@ -238,36 +284,91 @@
   }
   function drawSpark(canvas, sym) {
     if (!canvas) { return; }
-    var dpr = window.devicePixelRatio || 1;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
     var w = canvas.offsetWidth || 120, h = canvas.offsetHeight || 34;
     canvas.width = w * dpr; canvas.height = h * dpr;
     var ctx = canvas.getContext("2d");
-    ctx.scale(dpr, dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
     var rnd = mulberry32(seedOf(sym));
     var s = SAMPLE.find(function (x) { return x.sym === sym; });
     var bull = !s || s.chg >= 0, v = h * 0.6, pts = [];
     for (var i = 0; i <= 20; i++) { v += (rnd() - 0.5) * 7 + (bull ? -0.7 : 0.7); v = Math.max(4, Math.min(h - 4, v)); pts.push([i * (w / 20), v]); }
+    /* faint grid */
+    ctx.strokeStyle = "rgba(255,255,255,0.07)";
+    ctx.lineWidth = 1;
+    [0.33, 0.66].forEach(function (f) {
+      ctx.beginPath(); ctx.moveTo(0, h * f); ctx.lineTo(w, h * f); ctx.stroke();
+    });
+    var col = bull ? "#00ff88" : "#ff3355";
+    var rgb = bull ? "0,255,136" : "255,51,85";
+    /* gradient fill under the line */
+    var g = ctx.createLinearGradient(0, 0, 0, h);
+    g.addColorStop(0, "rgba(" + rgb + ",.32)");
+    g.addColorStop(1, "rgba(" + rgb + ",0)");
     ctx.beginPath();
     pts.forEach(function (p, i) { i === 0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]); });
-    ctx.strokeStyle = bull ? "#00c853" : "#ff3b5c"; ctx.lineWidth = 1.6; ctx.stroke();
     ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
-    ctx.fillStyle = bull ? "rgba(0,200,83,.14)" : "rgba(239,68,68,.14)"; ctx.fill();
+    ctx.fillStyle = g; ctx.fill();
+    /* glowing line: wide faint pass + bright pass */
+    ctx.beginPath();
+    pts.forEach(function (p, i) { i === 0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]); });
+    ctx.strokeStyle = "rgba(" + rgb + ",.25)"; ctx.lineWidth = 4; ctx.lineJoin = "round"; ctx.stroke();
+    ctx.strokeStyle = col; ctx.lineWidth = 1.6; ctx.stroke();
+    /* glowing last point */
+    var last = pts[pts.length - 1];
+    ctx.beginPath(); ctx.arc(last[0], last[1], 5, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(" + rgb + ",.3)"; ctx.fill();
+    ctx.beginPath(); ctx.arc(last[0], last[1], 2, 0, Math.PI * 2);
+    ctx.fillStyle = "#ffffff"; ctx.fill();
   }
   function drawLineChart(canvas, chg) {
     if (!canvas) { return; }
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var w = canvas.offsetWidth || 480, h = 220;
+    canvas.width = w * dpr; canvas.height = h * dpr;
+    canvas.style.height = h + "px";
     var ctx = canvas.getContext("2d");
-    var w = canvas.width = canvas.offsetWidth || 480, h = canvas.height = 220;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = chg >= 0 ? "rgba(0,200,83,.14)" : "rgba(239,68,68,.14)";
+    var rgb = chg >= 0 ? "0,200,83" : "239,68,68";
+    var col = chg >= 0 ? "#00c853" : "#ff3b5c";
+    /* faint grid */
+    ctx.strokeStyle = "rgba(255,255,255,0.06)";
+    ctx.lineWidth = 1;
+    [0.25, 0.5, 0.75].forEach(function (f) {
+      ctx.beginPath(); ctx.moveTo(0, h * f); ctx.lineTo(w, h * f); ctx.stroke();
+    });
+    /* order-block zone with a vertical gradient */
+    var zg = ctx.createLinearGradient(0, h * 0.55, 0, h * 0.73);
+    zg.addColorStop(0, "rgba(" + rgb + ",.20)");
+    zg.addColorStop(1, "rgba(" + rgb + ",.03)");
+    ctx.fillStyle = zg;
     ctx.fillRect(0, h * 0.55, w, h * 0.18);
-    ctx.fillStyle = chg >= 0 ? "#00c853" : "#ff3b5c";
+    ctx.fillStyle = col;
     ctx.font = "12px sans-serif";
     ctx.fillText("Order block zone", 10, h * 0.55 - 6);
     var rnd = mulberry32(42), pts = [], i, v = h * 0.62;
-    for (i = 0; i <= 24; i++) { v += (rnd() - 0.5) * 10 + (chg >= 0 ? -3.2 : 3.2); pts.push([i * (w / 24), v]); }
+    for (i = 0; i <= 24; i++) { v += (rnd() - 0.5) * 10 + (chg >= 0 ? -3.2 : 3.2); v = Math.max(10, Math.min(h - 10, v)); pts.push([i * (w / 24), v]); }
+    /* gradient fill under the line */
+    var g = ctx.createLinearGradient(0, 0, 0, h);
+    g.addColorStop(0, "rgba(" + rgb + ",.30)");
+    g.addColorStop(1, "rgba(" + rgb + ",0)");
     ctx.beginPath();
     pts.forEach(function (p, idx) { idx === 0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]); });
-    ctx.strokeStyle = chg >= 0 ? "#00c853" : "#ff3b5c"; ctx.lineWidth = 2; ctx.stroke();
+    ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
+    ctx.fillStyle = g; ctx.fill();
+    /* glowing line: wide faint pass + bright pass */
+    ctx.beginPath();
+    pts.forEach(function (p, idx) { idx === 0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]); });
+    ctx.strokeStyle = "rgba(" + rgb + ",.28)"; ctx.lineWidth = 5; ctx.lineJoin = "round"; ctx.stroke();
+    ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.stroke();
+    /* glowing end dot */
+    var last = pts[pts.length - 1];
+    ctx.beginPath(); ctx.arc(last[0], last[1], 7, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(" + rgb + ",.3)"; ctx.fill();
+    ctx.beginPath(); ctx.arc(last[0], last[1], 3, 0, Math.PI * 2);
+    ctx.fillStyle = "#ffffff"; ctx.fill();
     ctx.setLineDash([5, 5]); ctx.strokeStyle = "#e8c87a";
     ctx.beginPath(); ctx.moveTo(0, h * 0.30); ctx.lineTo(w, h * 0.30); ctx.stroke();
     ctx.setLineDash([]);
@@ -275,26 +376,26 @@
   }
 
   /* ---------- Board rendering ---------- */
-  function rowHtml(s) {
+  function rowHtml(s, d) {
     var bull = s.chg >= 0;
-    return "<div class='flow-row" + (bull ? "" : " bear") + "' data-sym='" + s.sym + "' data-sector='" + s.sector + "'>" +
+    return "<div class='flow-row" + (bull ? "" : " bear") + "' style='--d:" + (d || 0) + "ms' data-sym='" + s.sym + "' data-sector='" + s.sector + "'>" +
       "<div style='min-width:0'><b>" + s.sym + "</b><div class='str'><i style='width:" + s.strength + "%'></i></div></div>" +
       "<div style='text-align:right'><span class='" + cls(s.chg) + "' style='font-weight:800'>" + sign(s.chg) + "</span><br>" +
       "<span class='muted' style='font-size:.72rem'>" + s.strength + " · " + s.sector + "</span></div></div>";
   }
-  function miniHtml(s) {
+  function miniHtml(s, d) {
     var bull = s.chg >= 0;
-    return "<div class='mini-card " + (bull ? "bull" : "bear") + "' data-sym='" + s.sym + "' data-sector='" + s.sector + "'>" +
+    return "<div class='mini-card " + (bull ? "bull" : "bear") + "' style='--d:" + (d || 0) + "ms' data-sym='" + s.sym + "' data-sector='" + s.sector + "'>" +
       "<div class='mc-top'><span>" + s.sym + " <span class='" + cls(s.chg) + "'>" + sign(s.chg) + "</span></span>" +
       "<span class='mc-tag'>" + (bull ? "LONG BUILD-UP" : "SHORT BUILD-UP") + "</span></div>" +
       "<canvas data-spark='" + s.sym + "'></canvas></div>";
   }
-  function bigHtml(s) {
+  function bigHtml(s, d) {
     var bull = s.chg >= 0;
     var stats = bull
       ? [["ZONE", s.ob], ["R1", pct(s.r1)], ["R2", pct(s.r2)], ["S1", pct(s.s1)], ["RISK", s.rr]]
       : [["R1", pct(s.r1)], ["ZONE", s.ob], ["S1", pct(s.s1)], ["S2", pct(s.s2)], ["RISK", s.rr]];
-    return "<div class='big-card " + (bull ? "bull" : "bear") + "' data-sym='" + s.sym + "' data-sector='" + s.sector + "'>" +
+    return "<div class='big-card " + (bull ? "bull" : "bear") + "' style='--d:" + (d || 0) + "ms' data-sym='" + s.sym + "' data-sector='" + s.sector + "'>" +
       "<div class='bc-head'><span class='bc-badge'>" + (bull ? "BULL" : "BEAR") + "</span>" +
       "<span class='bc-sym'>" + s.sym + "</span>" +
       "<span class='bc-chg " + cls(s.chg) + "'>" + sign(s.chg) + "</span></div>" +
@@ -303,45 +404,68 @@
       "<div class='bc-stats'>" + stats.map(function (st) { return "<div><span>" + st[0] + "</span><b>" + st[1] + "</b></div>"; }).join("") + "</div></div>";
   }
 
+  var FLOW_FIRST = true;
   function renderFlow() {
     var rows = $("flow-rows"), midB = $("mid-bull"), midR = $("mid-bear"), right = $("flow-right");
     if (!rows || !midB || !midR || !right) { return; }
     var up = bulls(), dn = bears();
+    var step = FLOW_FIRST ? 22 : 0;
     rows.querySelectorAll(".flow-row").forEach(function (el) { el.remove(); });
-    rows.insertAdjacentHTML("beforeend", up.concat(dn).map(rowHtml).join(""));
-    midB.innerHTML = "<h4>Long build-up</h4>" + up.map(miniHtml).join("");
-    midR.innerHTML = "<h4>Short build-up</h4>" + dn.map(miniHtml).join("");
-    right.innerHTML = "<h4>Top picks</h4>" + up.slice(0, 3).map(bigHtml).join("") + dn.slice(0, 3).map(bigHtml).join("");
+    rows.insertAdjacentHTML("beforeend", up.concat(dn).map(function (s, i) { return rowHtml(s, i * step); }).join(""));
+    midB.innerHTML = "<h4>Long build-up</h4>" + up.map(function (s, i) { return miniHtml(s, i * step); }).join("");
+    midR.innerHTML = "<h4>Short build-up</h4>" + dn.map(function (s, i) { return miniHtml(s, i * step); }).join("");
+    right.innerHTML = "<h4>Top picks</h4>" + up.slice(0, 3).map(function (s, i) { return bigHtml(s, i * step); }).join("") + dn.slice(0, 3).map(function (s, i) { return bigHtml(s, (i + 3) * step); }).join("");
+    var topPick = right.querySelector(".big-card");
+    if (topPick) { topPick.classList.add("top-pick"); }
     document.querySelectorAll("[data-spark]").forEach(function (c) { drawSpark(c, c.getAttribute("data-spark")); });
     document.querySelectorAll("[data-candles]").forEach(function (c) { drawCandles(c, c.getAttribute("data-candles"), { count: 22 }); });
+    if (FLOW_FIRST) {
+      FLOW_FIRST = false;
+      setTimeout(function () { var b = $("flow-board"); if (b) { b.classList.add("rendered"); } }, 1400);
+    }
     requestAnimationFrame(buildFlow);
   }
 
-  /* ---------- Animated flow canvas ---------- */
-  var flowPaths = [], particles = [];
+  /* ---------- Animated flow canvas: 40+ layered glowing strands ---------- */
+  var flowPaths = [], particles = [], bgLayer = null;
+  var flowVisible = true, flowStatic = false;
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { flowStatic = true; }
   function pointIn(el, edge) {
     var board = $("flow-board").getBoundingClientRect();
     var r = el.getBoundingClientRect();
     return { x: (edge === "left" ? r.left : r.right) - board.left, y: r.top + r.height / 2 - board.top };
   }
-  function cubic(p0, p1, t) {
-    var mx = (p0.x + p1.x) / 2;
-    var u = 1 - t;
+  /* Point on a strand's cubic bezier at t (control x stored per strand). */
+  function pathPoint(fp, t) {
+    var mx = fp.mx, u = 1 - t;
     return {
-      x: u * u * u * p0.x + 3 * u * u * t * mx + 3 * u * t * t * mx + t * t * t * p1.x,
-      y: u * u * u * p0.y + 3 * u * u * t * p0.y + 3 * u * t * t * p1.y + t * t * t * p1.y
+      x: u * u * u * fp.p0.x + 3 * u * u * t * mx + 3 * u * t * t * mx + t * t * t * fp.p1.x,
+      y: u * u * u * fp.p0.y + 3 * u * u * t * fp.p0.y + 3 * u * t * t * fp.p1.y + t * t * t * fp.p1.y
     };
+  }
+  function strokePath(ctx, fp, width, color) {
+    ctx.beginPath();
+    ctx.moveTo(fp.p0.x, fp.p0.y);
+    ctx.bezierCurveTo(fp.mx, fp.p0.y, fp.mx, fp.p1.y, fp.p1.x, fp.p1.y);
+    ctx.strokeStyle = color; ctx.lineWidth = width; ctx.lineCap = "round";
+    ctx.stroke();
   }
   function buildFlow() {
     var canvas = $("flow-canvas"), board = $("flow-board");
     if (!canvas || !board) { return; }
-    var dpr = window.devicePixelRatio || 1;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
     var w = board.offsetWidth, h = board.offsetHeight;
+    if (!w || !h) { return; }
     canvas.width = w * dpr; canvas.height = h * dpr;
     canvas.style.width = w + "px"; canvas.style.height = h + "px";
     var ctx = canvas.getContext("2d");
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     flowPaths = [];
+    var rnd = mulberry32(20240 + (w ^ h));
+    function j(v, amt) { return v + (rnd() - 0.5) * amt; }
+    function addStrand(p0, p1, bull, layer, width, alpha, comet) {
+      flowPaths.push({ p0: p0, p1: p1, mx: (p0.x + p1.x) / 2 + (rnd() - 0.5) * 50, bull: bull, layer: layer, w: width, alpha: alpha, comet: !!comet, ct: rnd() });
+    }
     document.querySelectorAll(".flow-row").forEach(function (row) {
       if (row.offsetParent === null) { return; }
       var sym = row.getAttribute("data-sym");
@@ -350,53 +474,81 @@
       var s = SAMPLE.find(function (x) { return x.sym === sym; });
       var bull = s && s.chg >= 0;
       var p0 = pointIn(row, "right"), p1 = pointIn(mini, "left");
-      flowPaths.push({ p0: p0, p1: p1, bull: bull, w: 1 });
+      /* ambient background strand (jittered, thick, dim) */
+      addStrand({ x: p0.x, y: j(p0.y, 12) }, { x: p1.x, y: j(p1.y, 12) }, bull, "bg", 2.6 + rnd() * 2, 0.09 + rnd() * 0.08, false);
+      /* main foreground strand */
+      addStrand(p0, p1, bull, "fg", 1.05 + rnd() * 0.5, 0.5 + rnd() * 0.25, rnd() < 0.55);
       var big = document.querySelector(".big-card[data-sym='" + sym + "']");
       if (big && big.offsetParent !== null) {
         var q0 = pointIn(mini, "right"), q1 = pointIn(big, "left");
-        flowPaths.push({ p0: q0, p1: q1, bull: bull, w: 2 });
+        addStrand({ x: q0.x, y: j(q0.y, 10) }, { x: q1.x, y: j(q1.y, 10) }, bull, "bg", 2.4 + rnd() * 1.8, 0.09 + rnd() * 0.08, false);
+        addStrand(q0, q1, bull, "fg", 1.15 + rnd() * 0.5, 0.55 + rnd() * 0.25, true);
       }
     });
+    /* pre-render the background layer once (blurred, dim) — cheap per frame */
+    bgLayer = document.createElement("canvas");
+    bgLayer.width = w * dpr; bgLayer.height = h * dpr;
+    var bctx = bgLayer.getContext("2d");
+    bctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    try { bctx.filter = "blur(2px)"; } catch (e) {}
+    flowPaths.forEach(function (fp) {
+      if (fp.layer !== "bg") { return; }
+      strokePath(bctx, fp, fp.w, fp.bull ? "rgba(0,255,136," + fp.alpha + ")" : "rgba(255,51,85," + fp.alpha + ")");
+    });
+    try { bctx.filter = "none"; } catch (e) {}
+    /* glowing particles ride the foreground strands */
     particles = [];
     flowPaths.forEach(function (fp, i) {
-      var n = fp.w === 2 ? 2 : 1;
-      for (var k = 0; k < n; k++) {
-        particles.push({ path: i, t: (k / n + (i % 5) * 0.13) % 1, speed: 0.0016 + (i % 3) * 0.0005 });
-      }
+      if (fp.layer !== "fg") { return; }
+      particles.push({ path: i, t: rnd(), speed: 0.0016 + rnd() * 0.0018, r: 1.7 + rnd() * 1.3 });
     });
+    if (flowStatic) { drawFlowFrame(); }
   }
   function drawFlowFrame() {
     var canvas = $("flow-canvas");
-    if (canvas && !document.hidden) {
+    if (canvas && !document.hidden && flowVisible) {
       var ctx = canvas.getContext("2d");
-      var dpr = window.devicePixelRatio || 1;
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var w = canvas.offsetWidth, h = canvas.offsetHeight;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.clearRect(0, 0, canvas.offsetWidth, canvas.offsetHeight);
+      ctx.clearRect(0, 0, w, h);
+      if (bgLayer) { ctx.drawImage(bgLayer, 0, 0, w, h); }
+      /* foreground strands: wide faint pass (fake glow) + narrow bright pass */
       flowPaths.forEach(function (fp) {
-        var mx = (fp.p0.x + fp.p1.x) / 2;
-        ctx.beginPath();
-        ctx.moveTo(fp.p0.x, fp.p0.y);
-        ctx.bezierCurveTo(mx, fp.p0.y, mx, fp.p1.y, fp.p1.x, fp.p1.y);
-        ctx.strokeStyle = fp.bull ? "rgba(0,200,83," + (fp.w === 2 ? 0.5 : 0.28) + ")" : "rgba(255,59,92," + (fp.w === 2 ? 0.5 : 0.28) + ")";
-        ctx.lineWidth = fp.w === 2 ? 1.6 : 1;
-        ctx.stroke();
+        if (fp.layer !== "fg") { return; }
+        var base = fp.bull ? "0,255,136" : "255,51,85";
+        strokePath(ctx, fp, fp.w * 3.2, "rgba(" + base + ",0.10)");
+        strokePath(ctx, fp, fp.w, "rgba(" + base + "," + fp.alpha + ")");
       });
+      /* bright comets sliding along some strands */
+      flowPaths.forEach(function (fp) {
+        if (fp.layer !== "fg" || !fp.comet) { return; }
+        fp.ct = (fp.ct + 0.0018) % 1;
+        var t1 = fp.ct, t0 = Math.max(0, t1 - 0.12);
+        var base = fp.bull ? "0,255,136" : "255,51,85";
+        ctx.beginPath();
+        for (var i = 0; i <= 10; i++) {
+          var p = pathPoint(fp, t0 + (t1 - t0) * i / 10);
+          if (i === 0) { ctx.moveTo(p.x, p.y); } else { ctx.lineTo(p.x, p.y); }
+        }
+        ctx.strokeStyle = "rgba(" + base + ",0.30)"; ctx.lineWidth = 4; ctx.lineCap = "round"; ctx.stroke();
+        ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.lineWidth = 1.4; ctx.stroke();
+      });
+      /* particles */
       particles.forEach(function (pt) {
         pt.t += pt.speed;
         if (pt.t > 1) { pt.t = 0; }
         var fp = flowPaths[pt.path];
         if (!fp) { return; }
-        var pos = cubic(fp.p0, fp.p1, pt.t);
-        ctx.beginPath();
-        ctx.arc(pos.x, pos.y, fp.w === 2 ? 3 : 2.2, 0, Math.PI * 2);
-        ctx.fillStyle = fp.bull ? "rgba(74,222,128,.95)" : "rgba(255,120,140,.95)";
-        ctx.shadowColor = fp.bull ? "#00c853" : "#ff3b5c";
-        ctx.shadowBlur = 8;
-        ctx.fill();
-        ctx.shadowBlur = 0;
+        var pos = pathPoint(fp, pt.t);
+        var base = fp.bull ? "0,255,136" : "255,51,85";
+        ctx.beginPath(); ctx.arc(pos.x, pos.y, pt.r * 2.6, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(" + base + ",0.18)"; ctx.fill();
+        ctx.beginPath(); ctx.arc(pos.x, pos.y, pt.r, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(255,255,255,0.95)"; ctx.fill();
       });
     }
-    requestAnimationFrame(drawFlowFrame);
+    if (!flowStatic) { requestAnimationFrame(drawFlowFrame); }
   }
 
   /* ---------- Detail popup ---------- */
@@ -432,7 +584,7 @@
       "<a class='btn ghost small' href='board.html'>Back to board</a></div>";
     m.classList.add("open");
     var mc = $("modal-chart");
-    if (mc) { mc.style.height = "280px"; drawCandles(mc, sym, { count: 40, lines: true }); }
+    if (mc) { mc.style.height = "280px"; drawCandles(mc, sym, { count: 40, lines: true, volume: true }); }
     var wlBtn = $("modal-wl");
     if (wlBtn) {
       wlBtn.addEventListener("click", function () {
@@ -515,6 +667,26 @@
       if (rsT) { clearTimeout(rsT); }
       rsT = setTimeout(buildFlow, 200);
     });
+    /* pause the flow animation while the board is off-screen */
+    if ("IntersectionObserver" in window && $("flow-board")) {
+      new IntersectionObserver(function (entries) { flowVisible = entries[0].isIntersecting; }).observe($("flow-board"));
+    }
+    /* mouse-move 3D tilt on the big BULL/BEAR cards (up to ~6deg) */
+    var flowRight = $("flow-right");
+    if (flowRight) {
+      flowRight.addEventListener("mousemove", function (ev) {
+        var card = ev.target.closest(".big-card");
+        if (!card) { return; }
+        var r = card.getBoundingClientRect();
+        var rx = (0.5 - (ev.clientY - r.top) / r.height) * 12;
+        var ry = ((ev.clientX - r.left) / r.width - 0.5) * 12;
+        card.style.transform = "perspective(700px) rotateX(" + rx.toFixed(2) + "deg) rotateY(" + ry.toFixed(2) + "deg) translateY(-3px)";
+      });
+      flowRight.addEventListener("mouseout", function (ev) {
+        var card = ev.target.closest(".big-card");
+        if (card && !card.contains(ev.relatedTarget)) { card.style.transform = ""; }
+      });
+    }
 
     var currentSector = "All";
     function applyFilters() {

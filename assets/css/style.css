@@ -202,29 +202,36 @@ label{font-size:.88rem;font-weight:600;color:var(--muted);display:block;margin-b
 .live-meta{font-size:.85rem;color:var(--muted)}
 .demo-label{font-size:.85rem;color:var(--gold)}
 
-/* Flow visualisation */
-.flow-board{position:relative;display:grid;grid-template-columns:190px minmax(220px,1fr) 300px 320px;gap:14px;background:linear-gradient(180deg,rgba(0,200,83,.05),transparent 48%,rgba(239,68,68,.05));border:1px solid var(--border);border-radius:20px;padding:16px;overflow:hidden}
+/* 3D stage: glow orbs + subtle perspective tilt on the flow board */
+.board-stage{position:relative}
+.glow-orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0;opacity:.55}
+.orb-green{width:520px;height:300px;top:-70px;left:6%;background:radial-gradient(circle,rgba(0,255,136,.34),transparent 65%)}
+.orb-red{width:520px;height:300px;bottom:-80px;right:4%;background:radial-gradient(circle,rgba(255,51,85,.30),transparent 65%)}
+.orb-core{width:380px;height:220px;top:38%;left:34%;background:radial-gradient(circle,rgba(0,200,83,.12),transparent 65%);opacity:.5}
+.flow-board{position:relative;z-index:1;display:grid;grid-template-columns:200px minmax(280px,1fr) 350px;gap:10px;background:linear-gradient(180deg,rgba(0,200,83,.07),rgba(10,10,15,.55) 42%,rgba(239,68,68,.07));border:1px solid var(--border);border-radius:20px;padding:12px;overflow:hidden;transform:perspective(1400px) rotateX(1.6deg);transform-origin:center top;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 24px 60px rgba(0,0,0,.5)}
 #flow-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 .flow-col{position:relative;z-index:1;display:flex;flex-direction:column;gap:8px;min-width:0}
 .flow-col h4{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:2px 0 4px}
-.flow-row{display:flex;justify-content:space-between;align-items:center;gap:6px;background:rgba(18,18,28,.85);border:1px solid var(--border);border-radius:9px;padding:6px 9px;font-size:.82rem;cursor:pointer}
-.flow-row:hover{border-color:var(--green)}
-.flow-row.bear:hover{border-color:var(--red)}
+.flow-row{display:flex;justify-content:space-between;align-items:center;gap:6px;background:linear-gradient(180deg,rgba(24,24,38,.92),rgba(14,14,22,.92));border:1px solid var(--border);border-radius:9px;padding:4px 8px;font-size:.78rem;cursor:pointer;transition:border-color .2s,box-shadow .2s,transform .2s;animation:cardIn .45s cubic-bezier(.2,.7,.3,1) both;animation-delay:var(--d,0ms)}
+.flow-row:hover{border-color:var(--green);box-shadow:0 0 14px rgba(0,200,83,.28);transform:translateX(2px)}
+.flow-row.bear:hover{border-color:var(--red);box-shadow:0 0 14px rgba(255,59,92,.28)}
 .flow-row b{font-weight:800}
 .flow-row .str{height:5px;border-radius:99px;background:var(--surface2);overflow:hidden;margin-top:3px}
 .flow-row .str i{display:block;height:100%;background:var(--green)}
 .flow-row.bear .str i{background:var(--red)}
-.mini-card{background:rgba(18,18,28,.92);border:1px solid var(--border);border-radius:10px;padding:8px 10px;cursor:pointer;min-height:64px}
-.mini-card:hover{border-color:var(--green)}
-.mini-card.bear:hover{border-color:var(--red)}
+.mini-card{background:linear-gradient(180deg,rgba(24,24,38,.94),rgba(13,13,20,.94));border:1px solid var(--border);border-radius:10px;padding:7px 9px;cursor:pointer;min-height:62px;transition:border-color .2s,box-shadow .2s,transform .2s;animation:cardIn .45s cubic-bezier(.2,.7,.3,1) both;animation-delay:var(--d,0ms)}
+.mini-card:hover{border-color:var(--green);box-shadow:0 0 16px rgba(0,200,83,.3);transform:translateY(-1px)}
+.mini-card.bear:hover{border-color:var(--red);box-shadow:0 0 16px rgba(255,59,92,.3)}
 .mini-card .mc-top{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;font-weight:800}
 .mini-card .mc-tag{font-size:.62rem;font-weight:800;letter-spacing:.06em;padding:2px 6px;border-radius:5px}
-.mini-card.bull .mc-tag{color:#052e16;background:var(--green)}
-.mini-card.bear .mc-tag{color:#fff;background:var(--red)}
+.mini-card.bull .mc-tag{color:#052e16;background:linear-gradient(100deg,#00c853,#00ff88,#00c853);background-size:200% 100%;animation:shimmer 2.8s linear infinite}
+.mini-card.bear .mc-tag{color:#fff;background:linear-gradient(100deg,#ff3b5c,#ff6b81,#ff3b5c);background-size:200% 100%;animation:shimmer 2.8s linear infinite}
 .mini-card canvas{display:block;width:100%;height:34px;margin-top:4px}
-.big-card{background:linear-gradient(180deg,rgba(0,200,83,.14),rgba(18,18,28,.94) 55%);border:1px solid rgba(0,200,83,.45);border-radius:14px;padding:12px;cursor:pointer}
-.big-card.bear{background:linear-gradient(180deg,rgba(239,68,68,.14),rgba(18,18,28,.94) 55%);border-color:rgba(239,68,68,.45)}
-.big-card:hover{transform:translateY(-1px)}
+.big-card{background:linear-gradient(160deg,rgba(0,255,136,.16),rgba(13,13,20,.72) 45%,rgba(13,13,20,.88));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(0,255,136,.42);border-radius:14px;padding:11px;cursor:pointer;transform-style:preserve-3d;will-change:transform;box-shadow:0 0 26px rgba(0,200,83,.16),inset 0 1px 0 rgba(255,255,255,.09);transition:transform .15s ease-out,box-shadow .25s ease,border-color .25s ease;animation:cardIn .5s cubic-bezier(.2,.7,.3,1) both;animation-delay:var(--d,0ms)}
+.big-card.bear{background:linear-gradient(160deg,rgba(255,51,85,.16),rgba(13,13,20,.72) 45%,rgba(13,13,20,.88));border-color:rgba(255,51,85,.42);box-shadow:0 0 26px rgba(255,59,92,.16),inset 0 1px 0 rgba(255,255,255,.09)}
+.big-card:hover{border-color:rgba(0,255,136,.75);box-shadow:0 0 38px rgba(0,200,83,.34),inset 0 1px 0 rgba(255,255,255,.12)}
+.big-card.bear:hover{border-color:rgba(255,51,85,.75);box-shadow:0 0 38px rgba(255,59,92,.34),inset 0 1px 0 rgba(255,255,255,.12)}
+.big-card.top-pick{border:1px solid transparent;background:linear-gradient(160deg,rgba(0,255,136,.18),rgba(13,13,20,.78) 48%,rgba(13,13,20,.9)) padding-box,linear-gradient(120deg,#00ff88,#00c853,#e8c87a,#00ff88) border-box;background-size:100% 100%,300% 300%;box-shadow:0 0 30px rgba(0,200,83,.28),inset 0 1px 0 rgba(255,255,255,.1);animation:cardIn .5s cubic-bezier(.2,.7,.3,1) both,borderShift 4s linear infinite;animation-delay:var(--d,0ms),0s}
 .big-card .bc-head{display:flex;align-items:center;gap:8px}
 .big-card .bc-badge{font-weight:900;font-size:.85rem;letter-spacing:.04em;padding:4px 10px;border-radius:7px}
 .big-card.bull .bc-badge{color:#052e16;background:var(--green)}
@@ -232,23 +239,30 @@ label{font-size:.88rem;font-weight:600;color:var(--muted);display:block;margin-b
 .big-card .bc-sym{font-weight:800;font-size:1.05rem}
 .big-card .bc-chg{margin-left:auto;font-weight:800;font-size:.9rem}
 .big-card .bc-tag{font-size:.68rem;font-weight:800;letter-spacing:.08em;color:var(--gold);margin:6px 0 2px}
-.big-card canvas{display:block;width:100%;height:86px;margin:4px 0 6px}
+.big-card canvas{display:block;width:100%;height:76px;margin:4px 0 6px}
 .bc-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;text-align:center}
 .bc-stats div{background:rgba(0,0,0,.3);border:1px solid var(--border);border-radius:8px;padding:5px 2px}
 .bc-stats span{display:block;font-size:.6rem;letter-spacing:.06em;color:var(--muted);font-weight:700}
 .bc-stats b{font-size:.8rem}
+@keyframes cardIn{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
+@keyframes borderShift{from{background-position:0 0,0% 0}to{background-position:0 0,300% 0}}
+@keyframes popIn{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+.flow-board.rendered .flow-row,.flow-board.rendered .mini-card,.flow-board.rendered .big-card{animation:none}
 @media(max-width:1080px){
-  .flow-board{grid-template-columns:170px minmax(160px,1fr) 260px}
+  .flow-board{grid-template-columns:170px minmax(200px,1fr) 280px}
   .flow-right{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,1fr)}
 }
 @media(max-width:860px){
   .side-nav{display:none}
-  .flow-board{grid-template-columns:1fr}
+  .flow-board{grid-template-columns:1fr;transform:none}
+  .glow-orb{display:none}
   #flow-canvas{display:none}
   .flow-right{grid-template-columns:1fr}
 }
 
 /* Popup (detail modal) */
+.modal.open .modal-card{animation:popIn .28s cubic-bezier(.2,.9,.3,1.15) both}
 .modal-card.wide{max-width:680px}
 .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
 @media(max-width:560px){.stat-grid{grid-template-columns:repeat(2,1fr)}}
